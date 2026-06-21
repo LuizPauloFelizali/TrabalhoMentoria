@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=BotaoStart
+comment0.text=\r\n\ Classe\ que\ representa\ o\ bot\u00E3o\ de\ iniciar\ o\ jogo\ na\ tela\ inicial.\r\n\ \r\n\ Este\ bot\u00E3o\ \u00E9\ exibido\ na\ tela\ principal\ e\ permite\ que\ o\ jogador\ inicie\r\n\ sua\ jornada,\ levando-o\ \u00E0\ tela\ de\ instru\u00E7\u00F5es.\ Herda\ todo\ o\ comportamento\r\n\ visual\ e\ de\ intera\u00E7\u00E3o\ da\ classe\ Botao.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.0.0\ \r\n\ @since\ 12.11.2025\r\n
+comment1.params=
+comment1.target=BotaoStart()
+comment1.text=\r\n\ Construtor\ da\ classe\ BotaoStart.\r\n\ \r\n\ Inicializa\ o\ bot\u00E3o\ carregando\ a\ imagem\ espec\u00EDfica\ do\ bot\u00E3o\ start.\r\n\ Todo\ o\ comportamento\ de\ hover\ e\ clique\ \u00E9\ herdado\ da\ classe\ Botao.\r\n
+numComments=2

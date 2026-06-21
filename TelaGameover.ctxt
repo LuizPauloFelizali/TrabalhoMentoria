@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=TelaGameover
+comment0.text=\r\n\ Classe\ que\ representa\ a\ tela\ de\ Game\ Over\ do\ jogo.\r\n\ \r\n\ Esta\ classe\ \u00E9\ exibida\ quando\ o\ jogador\ perde\ todas\ as\ vidas\ ou\ \u00E9\ capturado\r\n\ pelo\ Sequestrador.\ Mostra\ uma\ tela\ de\ derrota\ e\ reproduz\ uma\ m\u00FAsica\ de\r\n\ game\ over.\ O\ jogador\ pode\ reiniciar\ o\ jogo\ atrav\u00E9s\ do\ bot\u00E3o\ de\ restart.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 1.0.0\ \r\n\ @since\ 12.11.2025\r\n
+comment1.params=mundoAtual
+comment1.target=TelaGameover(greenfoot.World)
+comment1.text=\r\n\ Construtor\ da\ classe\ TelaGameover.\r\n\ \r\n\ Cria\ o\ mundo\ de\ Game\ Over\ com\ dimens\u00F5es\ 1080x700\ pixels,\ inicia\ a\r\n\ reprodu\u00E7\u00E3o\ da\ m\u00FAsica\ de\ derrota\ e\ prepara\ a\ interface\ visual\ com\r\n\ a\ tela\ de\ Game\ Over\ e\ bot\u00E3o\ de\ rein\u00EDcio.\r\n\ \r\n\ @param\ fase\ onde\ foi\ chamado.\r\n
+comment2.params=
+comment2.target=void\ preparar()
+comment2.text=\r\n\ Adiciona\ o\ bot\u00E3o\ da\ tela\ de\ Game\ Over.\r\n
+comment3.params=
+comment3.target=void\ processarBotoes()
+comment3.text=\r\n\ Sobreescreve\ o\ processamento\ de\ bot\u00F5es\ que\r\n\ fazem\ a\ trsansi\u00E7\u00E3o\ de\ cen\u00E1rio.\r\n
+numComments=4

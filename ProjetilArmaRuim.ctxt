@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=ProjetilArmaRuim
+comment0.text=\r\n\ Proj\u00E9til\ da\ arma\ b\u00E1sica\ do\ jogador.\r\n\ \r\n\ Representa\ o\ disparo\ padr\u00E3o\ do\ jogador\ antes\ de\ obter\ upgrades.\r\n\ Caracteriza-se\ por\ dano\ baixo\ e\ velocidade\ m\u00E9dia,\ seguindo\r\n\ precisamente\ a\ dire\u00E7\u00E3o\ do\ cursor\ do\ mouse.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\ \r\n\ @version\ 1.2.0\ \r\n\ @since\ 01.12.2025\r\n
+comment1.params=dono\ mouseX\ mouseY
+comment1.target=ProjetilArmaRuim(Player,\ int,\ int)
+comment1.text=\r\n\ Construtor\ para\ proj\u00E9til\ direcionado\ pelo\ mouse.\r\n\ \r\n\ Armazena\ as\ coordenadas\ do\ cursor\ para\ configura\u00E7\u00E3o\ posterior.\r\n\ O\ movimento\ ser\u00E1\ configurado\ em\ addedToWorld().\r\n\ \r\n\ @param\ dono\ Jogador\ que\ disparou\r\n\ @param\ mouseX\ Coordenada\ X\ do\ cursor\ do\ mouse\r\n\ @param\ mouseY\ Coordenada\ Y\ do\ cursor\ do\ mouse\r\n
+comment2.params=dono\ direcao
+comment2.target=ProjetilArmaRuim(Player,\ int)
+comment2.text=\r\n\ Construtor\ alternativo\ para\ dire\u00E7\u00E3o\ fixa.\r\n\ \r\n\ Mantido\ para\ compatibilidade\ com\ sistemas\ antigos.\r\n\ Configura\ movimento\ imediatamente\ (dire\u00E7\u00E3o\ cardeal).\r\n\ \r\n\ @param\ dono\ Jogador\ que\ disparou\r\n\ @param\ direcao\ Dire\u00E7\u00E3o\ fixa\ do\ disparo\ (0-3)\r\n
+comment3.params=mundo
+comment3.target=void\ addedToWorld(greenfoot.World)
+comment3.text=\r\n\ Configura\ movimento\ final\ quando\ adicionado\ ao\ mundo.\r\n\ \r\n\ Se\ foi\ constru\u00EDdo\ com\ coordenadas\ de\ mouse,\ configura\r\n\ movimento\ direcionado\ ao\ ponto.\ Caso\ contr\u00E1rio,\ mant\u00E9m\r\n\ dire\u00E7\u00E3o\ fixa\ j\u00E1\ configurada.\r\n\ \r\n\ @param\ mundo\ Mundo\ ao\ qual\ o\ proj\u00E9til\ foi\ adicionado\r\n
+comment4.params=
+comment4.target=void\ carregarSprites()
+comment4.text=\r\n\ Carrega\ a\ sprite\ espec\u00EDfica\ da\ arma\ ruim.\r\n\ \r\n\ REQUER\ arquivo\ "projetil_ruim.png"\ no\ diret\u00F3rio\ de\ imagens.\r\n\ Redimensiona\ para\ tamanho\ padr\u00E3o\ (8x8\ pixels).\r\n
+comment5.params=
+comment5.target=int\ getCooldown()
+comment5.text=\r\n\ Getter\ para\ o\ cooldown\ da\ cadencia.\r\n
+numComments=6

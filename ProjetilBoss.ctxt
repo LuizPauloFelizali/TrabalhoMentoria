@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=ProjetilBoss
+comment0.text=\r\n\ Proj\u00E9til\ disparado\ pelo\ Boss\ final\ com\ sistema\ de\ mira\ inteligente.\r\n\ \r\n\ Implementa\ IA\ avan\u00E7ada\ onde\ apenas\ 33%\ dos\ tiros\ s\u00E3o\ precisos,\r\n\ enquanto\ 67%\ erram\ propositalmente\ por\ uma\ margem\ controlada.\r\n\ Este\ sistema\ for\u00E7a\ o\ jogador\ a\ se\ mover\ constantemente\ e\r\n\ adiciona\ profundidade\ t\u00E1tica\ ao\ combate.\r\n\ \r\n\ Caracter\u00EDsticas\:\r\n\ -\ Dano\:\ 1\ ponto\ ao\ jogador\r\n\ -\ Velocidade\:\ 5\ pixels/act\r\n\ -\ Sistema\:\ 33%\ tiros\ precisos,\ 67%\ tiros\ com\ erro\ controlado\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\ \r\n\ @version\ 2.0.0\ \r\n\ @since\ 01.12.2025\r\n
+comment1.params=dono\ direcao\ alvoX\ alvoY
+comment1.target=ProjetilBoss(greenfoot.Actor,\ int,\ int,\ int)
+comment1.text=\r\n\ Construtor\ do\ proj\u00E9til\ do\ Boss\ com\ IA\ de\ mira.\r\n\ \r\n\ Decide\ aleatoriamente\ se\ este\ tiro\ ser\u00E1\ preciso\ (33%\ chance)\r\n\ ou\ se\ errar\u00E1\ propositalmente\ (67%\ chance).\ Configura\ movimento\r\n\ inicial\ na\ dire\u00E7\u00E3o\ especificada.\r\n\ \r\n\ @param\ dono\ Boss\ que\ disparou\r\n\ @param\ direcao\ Dire\u00E7\u00E3o\ cardeal\ aproximada\ (0-3)\r\n\ @param\ alvoX\ Coordenada\ X\ do\ jogador\ alvo\r\n\ @param\ alvoY\ Coordenada\ Y\ do\ jogador\ alvo\r\n
+comment2.params=dono\ direcao
+comment2.target=ProjetilBoss(greenfoot.Actor,\ int)
+comment2.text=\r\n\ Construtor\ alternativo\ para\ compatibilidade.\r\n\ \r\n\ Mantido\ para\ c\u00F3digo\ legado,\ usa\ dire\u00E7\u00E3o\ fixa\ sem\ IA.\r\n\ \r\n\ @param\ dono\ Boss\ que\ disparou\r\n\ @param\ direcao\ Dire\u00E7\u00E3o\ fixa\ do\ disparo\ (0-3)\r\n
+comment3.params=mundo
+comment3.target=void\ addedToWorld(greenfoot.World)
+comment3.text=\r\n\ Configura\ movimento\ final\ quando\ adicionado\ ao\ mundo.\r\n\ \r\n\ Se\ tiver\ alvo\ espec\u00EDfico,\ reconfigura\ movimento\ para\r\n\ usar\ sistema\ preciso\ ou\ com\ erro.\ Caso\ contr\u00E1rio,\r\n\ mant\u00E9m\ dire\u00E7\u00E3o\ fixa\ j\u00E1\ configurada.\r\n\ \r\n\ @param\ mundo\ Mundo\ ao\ qual\ o\ proj\u00E9til\ foi\ adicionado\r\n
+comment4.params=
+comment4.target=void\ carregarSprites()
+comment4.text=\r\n\ Carrega\ a\ sprite\ espec\u00EDfica\ do\ Boss.\r\n
+comment5.params=
+comment5.target=void\ acertarInimigos()
+comment5.text=\r\n\ Sobrescreve\ colis\u00E3o\ com\ inimigos\ para\ proj\u00E9teis\ do\ Boss.\r\n\ \r\n\ Proj\u00E9teis\ do\ Boss\ n\u00E3o\ atingem\ outros\ inimigos,\r\n\ apenas\ o\ jogador.\ Isso\ previne\ "fogo\ amigo"\ acidental.\r\n
+comment6.params=
+comment6.target=boolean\ isTiroPreciso()
+comment6.text=\r\n\ Indica\ se\ este\ proj\u00E9til\ espec\u00EDfico\ \u00E9\ um\ tiro\ preciso.\r\n\ \r\n\ @return\ true\ se\ \u00E9\ tiro\ preciso,\ false\ se\ \u00E9\ tiro\ com\ erro\r\n
+comment7.params=
+comment7.target=int\ getDistanciaErro()
+comment7.text=\r\n\ Retorna\ a\ dist\u00E2ncia\ de\ erro\ configurada\ para\ tiros\ imprecisos.\r\n\ \r\n\ @return\ Dist\u00E2ncia\ lateral\ do\ erro\ em\ pixels\r\n
+numComments=8

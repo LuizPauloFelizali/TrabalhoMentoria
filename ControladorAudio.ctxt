@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=ControladorAudio
+comment0.text=\r\n\ Controlador\ centralizado\ para\ gerenciamento\ de\ \u00E1udio\ no\ jogo.\r\n\ \r\n\ Implementa\ um\ sistema\ unificado\ para\ reprodu\u00E7\u00E3o\ de\ trilha\ sonora\ e\r\n\ efeitos\ sonoros,\ resolvendo\ a\ limita\u00E7\u00E3o\ do\ Greenfoot\ de\ n\u00E3o\ pausar\r\n\ m\u00FAsicas\ automaticamente\ ao\ trocar\ de\ mundos.\ Fornece\ controle\ de\r\n\ volume\ global\ e\ gerencia\ o\ ciclo\ de\ vida\ dos\ recursos\ de\ \u00E1udio.\r\n\ \r\n\ @author\ FOX\u00B3\r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 1.0.0\r\n\ @since\ 12.11.2025\r\n
+comment1.params=arquivo
+comment1.target=void\ tocarMusica(java.lang.String)
+comment1.text=\r\n\ Toca\ uma\ m\u00FAsica\ em\ loop,\ parando\ qualquer\ m\u00FAsica\ anterior.\r\n\ \r\n\ @param\ arquivo\ Nome\ do\ arquivo\ de\ \u00E1udio\ a\ ser\ reproduzido\r\n
+comment2.params=arquivo
+comment2.target=void\ efeitosSonoros(java.lang.String)
+comment2.text=\r\n\ Reproduz\ um\ efeito\ sonoro\ uma\ vez\ com\ volume\ fixo.\r\n\ \r\n\ @param\ arquivo\ Nome\ do\ arquivo\ de\ efeito\ sonoro\ a\ ser\ reproduzido\r\n
+comment3.params=arquivo\ volume
+comment3.target=void\ efeitosSonoros(java.lang.String,\ int)
+comment3.text=\r\n\ Reproduz\ um\ efeito\ sonoro\ uma\ vez\ com\ volume\ mut\u00E1vel.\r\n\ \r\n\ @param\ arquivo\ Nome\ do\ arquivo\ de\ efeito\ sonoro\ a\ ser\ reproduzido\r\n\ @param\ volume\ novo\r\n
+comment4.params=
+comment4.target=void\ pararMusica()
+comment4.text=\r\n\ Para\ a\ reprodu\u00E7\u00E3o\ da\ m\u00FAsica\ atual\ e\ libera\ seus\ recursos.\r\n
+comment5.params=novoVolume
+comment5.target=void\ setVolume(int)
+comment5.text=\r\n\ Define\ o\ volume\ global\ da\ m\u00FAsica\ principal.\r\n\ \r\n\ @param\ novoVolume\ Novo\ volume\ entre\ 0\ (mudo)\ e\ 100\ (m\u00E1ximo)\r\n
+comment6.params=
+comment6.target=int\ getVolume()
+comment6.text=\r\n\ Retorna\ o\ volume\ global\ atual\ da\ m\u00FAsica.\r\n\ \r\n\ @return\ Volume\ atual\ entre\ 0\ e\ 100\r\n
+numComments=7

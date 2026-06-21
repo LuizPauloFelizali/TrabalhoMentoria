@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=HUDFaseTres
+comment0.text=\r\n\ HUD\ espec\u00EDfico\ para\ a\ Fase\ 3\ -\ Boss\ Fight.\r\n\ \r\n\ Exibe\ vidas\ do\ jogador,\ moedas\ e\ a\ barra\ de\ vida\ do\ boss\ final.\r\n\ A\ barra\ de\ vida\ \u00E9\ exibida\ de\ forma\ proeminente\ para\ mostrar\ o\r\n\ progresso\ da\ batalha\ contra\ o\ Sequestrador.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 1.0.0\ \r\n\ @since\ 03.12.2025\r\n
+comment1.params=boss
+comment1.target=HUDFaseTres(Boss)
+comment1.text=\r\n\ Construtor\ do\ HUD\ da\ Fase\ 3.\r\n\ \r\n\ @param\ boss\ Refer\u00EAncia\ ao\ boss\ para\ monitorar\ sua\ vida\r\n
+comment2.params=
+comment2.target=void\ atualizar()
+comment2.text=\r\n\ Atualiza\ a\ interface\ do\ HUD\ da\ Fase\ 3.\r\n\ \r\n\ Exibe\ vidas\ (esquerda),\ moedas\ (centro)\ e\ barra\ de\ vida\ do\ boss\ (direita).\r\n\ A\ barra\ de\ vida\ \u00E9\ uma\ representa\u00E7\u00E3o\ visual\ da\ sa\u00FAde\ restante\ do\ boss.\r\n
+comment3.params=x
+comment3.target=void\ desenharBarraVidaBoss(int)
+comment3.text=\r\n\ Desenha\ a\ barra\ de\ vida\ do\ boss.\r\n\ \r\n\ A\ barra\ possui\:\r\n\ -\ T\u00EDtulo\ "BOSS"\r\n\ -\ Barra\ de\ fundo\ (cinza\ escuro)\r\n\ -\ Barra\ de\ vida\ (vermelha,\ proporcional\ \u00E0\ vida\ atual)\r\n\ -\ Texto\ com\ HP\ num\u00E9rico\ (ex\:\ "75/100")\r\n\ -\ Efeitos\ visuais\ (bordas,\ sombras)\r\n\ \r\n\ @param\ x\ Posi\u00E7\u00E3o\ X\ inicial\ da\ barra\r\n
+comment4.params=x\ y
+comment4.target=void\ desenharBossDerrotado(int,\ int)
+comment4.text=\r\n\ Desenha\ mensagem\ quando\ o\ boss\ foi\ derrotado.\r\n\ \r\n\ @param\ x\ Posi\u00E7\u00E3o\ X\r\n\ @param\ y\ Posi\u00E7\u00E3o\ Y\r\n
+comment5.params=vidaAtual\ vidaMaxima
+comment5.target=greenfoot.Color\ obterCorVida(int,\ int)
+comment5.text=\r\n\ Determina\ a\ cor\ da\ barra\ de\ vida\ baseada\ na\ porcentagem.\r\n\ \r\n\ -\ Verde\:\ >\ 60%\ de\ vida\r\n\ -\ Amarelo\:\ 30-60%\ de\ vida\r\n\ -\ Vermelho\:\ <\ 30%\ de\ vida\r\n\ \r\n\ @param\ vidaAtual\ Vida\ atual\ do\ boss\r\n\ @param\ vidaMaxima\ Vida\ m\u00E1xima\ do\ boss\r\n\ @return\ Cor\ apropriada\ para\ a\ barra\r\n
+comment6.params=
+comment6.target=Boss\ getBoss()
+comment6.text=\r\n\ Retorna\ a\ refer\u00EAncia\ ao\ boss.\r\n\ \r\n\ @return\ Refer\u00EAncia\ ao\ boss\ atual\r\n
+numComments=7

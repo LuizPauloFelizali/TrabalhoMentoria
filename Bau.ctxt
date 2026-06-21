@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Bau
+comment0.text=\r\n\ Classe\ que\ representa\ o\ ba\u00FA\ contendo\ a\ chave\ necess\u00E1ria\ para\ escapar\ da\ casa.\r\n\ \r\n\ Implementa\ o\ sistema\ de\ enigma\ do\ jogo.\ O\ jogador\ precisa\ descobrir\r\n\ a\ senha\ correta\ atrav\u00E9s\ das\ pistas\ espalhadas\ pela\ casa\ para\ obter\r\n\ a\ chave\ que\ abre\ a\ porta\ de\ fuga.\r\n\ \r\n\ Herda\ de\ ItemInterativo\ para\ funcionalidades\ comuns\ de\ intera\u00E7\u00E3o.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.0.0\ \r\n\ @since\ 12.11.2025\r\n
+comment1.params=
+comment1.target=Bau()
+comment1.text=\r\n\ Construtor\ da\ classe\ Bau.\r\n\ \r\n\ Inicializa\ o\ ba\u00FA\ com\ uma\ hitbox\ de\ 40x50\ pixels.\r\n
+comment2.params=mensagem
+comment2.target=void\ investigar(Mensagem)
+comment2.text=\r\n\ Implementa\u00E7\u00E3o\ do\ m\u00E9todo\ abstrato\ da\ classe\ ItemInterativo.\r\n\ Gerencia\ a\ intera\u00E7\u00E3o\ completa\ com\ o\ ba\u00FA.\r\n\ \r\n\ Verifica\ se\ a\ chave\ j\u00E1\ foi\ coletada,\ solicita\ a\ senha\ ao\ jogador,\r\n\ valida\ a\ resposta\ e,\ se\ correta,\ permite\ coletar\ a\ chave.\r\n\ \r\n\ @param\ mensagem\ Sistema\ de\ mensagens\ para\ exibir\ feedback\ ao\ jogador\r\n
+comment3.params=
+comment3.target=void\ abrirBau()
+comment3.text=\r\n\ Abre\ o\ ba\u00FA\ e\ permite\ ao\ jogador\ coletar\ a\ chave.\r\n\ \r\n\ Exibe\ di\u00E1logo\ de\ confirma\u00E7\u00E3o\ e,\ se\ o\ jogador\ confirmar,\r\n\ adiciona\ a\ chave\ ao\ invent\u00E1rio\ atrav\u00E9s\ do\ ControladorPlayer.\r\n
+numComments=4

@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=MapaFaseTres
+comment0.text=\r\n\ Classe\ principal\ do\ mundo\ do\ jogo,\ representando\ a\ casa\ assombrada\ onde\ ocorre\ a\ a\u00E7\u00E3o.\r\n\ \r\n\ Esta\ classe\ \u00E9\ respons\u00E1vel\ por\:\r\n\ -\ Inicializar\ o\ cen\u00E1rio\ do\ jogo\ com\ posicionamentos\ preestabeleciddos\r\n\ -\ Gerenciar\ a\ m\u00FAsica\ de\ fundo\ (normal\ e\ de\ persegui\u00E7\u00E3o).\r\n\ -\ Carregar\ todos\ os\ elementos\ do\ jogo\ (mobs,\ HUD,\ paredes,\ pistas)\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.0.0\ \r\n\ @since\ 01.12.2025\r\n
+comment1.params=
+comment1.target=MapaFaseTres()
+comment1.text=\r\n\ Construtor\ da\ classe\ Casa.\r\n\ \r\n\ Inicializa\ o\ mundo\ do\ jogo\ com\ dimens\u00F5es\ 1080x700\ pixels\ e\ carrega\ todos\r\n\ os\ elementos\ necess\u00E1rios\:\ cen\u00E1rio,\ mobs,\ HUD,\ pistas\ e\ sistema\ de\ \u00E1udio.\r\n\ A\ posi\u00E7\u00E3o\ do\ ba\u00FA\ \u00E9\ determinada\ aleatoriamente\ no\ in\u00EDcio,\ com\ um\ sistema\r\n\ de\ trocas\ de\ cen\u00E1rio.\r\n
+comment2.params=
+comment2.target=void\ carregarFundo()
+comment2.text=\r\n\ Carrega\ o\ backgroud.\r\n
+comment3.params=
+comment3.target=void\ carregarHUD()
+comment3.text=\r\n\ Carrega\ o\ HUD\ (Head-Up\ Display)\ do\ jogo.\r\n\ \r\n\ Reseta\ o\ estado\ do\ jogo\ para\ valores\ iniciais\ e\ adiciona\ o\ objeto\r\n\ HUD\ na\ posi\u00E7\u00E3o\ superior\ esquerda\ da\ tela\ para\ exibir\ vidas,\ moedas\r\n\ e\ o\ cron\u00F4metro\ para\ achar\ o\ ant\u00EDdoto.\r\n
+comment4.params=
+comment4.target=void\ carregarElementos()
+comment4.text=\r\n\ Carrega\ os\ elementos\ do\ mapa.\r\n\ \r\n\ Carrega\ a\ sa\u00EDda,\ as\ moedas\ e\ o\ ant\u00EDdoto.\r\n
+comment5.params=
+comment5.target=void\ carregarCenario()
+comment5.text=\ \r\n\ Carrega\ os\ limites\ do\ cen\u00E1rio\ (as\ paredes).\ \r\n
+comment6.params=
+comment6.target=void\ carregarMobs()
+comment6.text=\r\n\ Carrega\ todos\ os\ mobs\ (personagens\ m\u00F3veis)\ no\ jogo.\r\n
+numComments=7

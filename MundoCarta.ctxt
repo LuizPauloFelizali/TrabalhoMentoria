@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=MundoCarta
+comment0.text=\r\n\ Classe\ que\ representa\ o\ mundo\ de\ visualiza\u00E7\u00E3o\ das\ cartas/pistas\ do\ jogo.\r\n\ \r\n\ Esta\ classe\ \u00E9\ respons\u00E1vel\ por\ exibir\ em\ tela\ cheia\ uma\ carta\ espec\u00EDfica\r\n\ que\ cont\u00E9m\ pistas\ sobre\ o\ enigma\ do\ lobisomem.\ O\ jogador\ pode\ ler\ a\ carta\r\n\ e\ retornar\ ao\ mundo\ anterior\ pressionando\ Enter.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.0.0\ \r\n\ @since\ 12.11.2025\r\n
+comment1.params=numeroCarta\ mundoAnterior
+comment1.target=MundoCarta(int,\ greenfoot.World)
+comment1.text=\r\n\ Construtor\ da\ classe\ MundoCarta.\r\n\ \r\n\ Cria\ um\ mundo\ de\ tamanho\ customizado\ 800x600\ pixels\ para\ exibir\ a\ carta\r\n\ especificada,\ utilizando\ dimens\u00F5es\ diferentes\ das\ padr\u00E3o.\ Armazena\ a\ \r\n\ refer\u00EAncia\ do\ mundo\ anterior\ para\ permitir\ que\ o\ jogador\ retorne\ ap\u00F3s\ ler\ a\ pista.\r\n\ \r\n\ @param\ numeroCarta\ N\u00FAmero\ da\ carta\ a\ ser\ exibida\ (corresponde\ ao\ arquivo\ carta'N'_lobisomem.png)\r\n\ @param\ mundoAnterior\ Refer\u00EAncia\ ao\ mundo\ de\ onde\ o\ jogador\ veio\ (Casa)\r\n
+comment2.params=
+comment2.target=void\ prepararCarta()
+comment2.text=\r\n\ Prepara\ e\ exibe\ a\ imagem\ da\ carta\ como\ fundo\ do\ mundo.\r\n\ \r\n\ Carrega\ a\ imagem\ correspondente\ ao\ n\u00FAmero\ da\ carta\ (carta1_lobisomem.png,\r\n\ carta2_lobisomem.png,\ etc.)\ e\ redimensiona\ para\ ocupar\ toda\ a\ tela,\r\n\ permitindo\ que\ o\ jogador\ leia\ a\ pista\ completa.\r\n
+comment3.params=
+comment3.target=void\ processarTeclas()
+comment3.text=\r\n\ Processa\ teclas\ pressionadas\ para\ navega\u00E7\u00E3o\ entre\ telas.\r\n\ Sobrescreve\ o\ m\u00E9todo\ da\ classe-m\u00E3e\ 'Cutscene'.\r\n
+numComments=4

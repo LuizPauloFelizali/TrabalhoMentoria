@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=TelaInstrucoesVila
+comment0.text=\r\n\ Classe\ que\ representa\ a\ tela\ de\ instru\u00E7\u00F5es\ do\ jogo\ da\ fase\ 2.\r\n\ \r\n\ Esta\ classe\ exibe\ as\ instru\u00E7\u00F5es\ e\ controles\ do\ jogo\ antes\ de\ iniciar\r\n\ a\ partida.\ O\ jogador\ pode\ ler\ as\ orienta\u00E7\u00F5es\ sobre\ como\ jogar\ e,\ ao\r\n\ pressionar\ 'enter',\ inicia\ o\ jogo\ na\ vila\ escondida.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.0.0\ \r\n\ @since\ 12.11.2025\r\n
+comment1.params=
+comment1.target=TelaInstrucoesVila()
+comment1.text=\r\n\ Construtor\ da\ classe\ TelaInstrucoesVila.\r\n\ \r\n\ Cria\ o\ mundo\ de\ instru\u00E7\u00F5es\ utilizando\ a\ classe\ base\ 'Cutscene',\r\n\ configura\ o\ fundo\ com\ as\ instru\u00E7\u00F5es\ da\ vila\ e\ inicia\ a\r\n\ reprodu\u00E7\u00E3o\ da\ m\u00FAsica\ ambiente\ da\ tela\ de\ instru\u00E7\u00F5es.\r\n
+comment2.params=
+comment2.target=void\ processarTeclas()
+comment2.text=\r\n\ Processa\ teclas\ pressionadas\ para\ navega\u00E7\u00E3o\ entre\ telas.\r\n\ Sobrescreve\ o\ m\u00E9todo\ da\ classe-m\u00E3e\ 'Cutscene'.\r\n
+numComments=3

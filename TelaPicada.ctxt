@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=TelaPicada
+comment0.text=\r\n\ Classe\ que\ representa\ a\ tela\ inicial/menu\ principal\ do\ jogo.\r\n\ \r\n\ Esta\ classe\ \u00E9\ o\ primeiro\ mundo\ exibido\ quando\ o\ jogo\ \u00E9\ iniciado.\r\n\ Apresenta\ a\ arte\ do\ jogo\ e\ um\ bot\u00E3o\ para\ o\ jogador\ come\u00E7ar\ sua\ jornada\r\n\ pela\ casa\ assombrada.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.0.0\ \r\n\ @since\ 12.11.2025\r\n
+comment1.params=
+comment1.target=TelaPicada()
+comment1.text=\r\n\ Construtor\ da\ classe\ TelaPicada.\r\n\ \r\n\ Cria\ o\ mundo\ inicial\ utilizando\ a\ classe-m\u00E3e\ 'Cutscene',\r\n\ configura\ o\ volume\ do\ \u00E1udio\ e\ prepara\ a\ interface\ visual\r\n\ com\ a\ tela\ de\ abertura\ e\ bot\u00E3o\ de\ in\u00EDcio.\r\n
+comment2.params=
+comment2.target=void\ preparar()
+comment2.text=\r\n\ Prepara\ a\ interface\ visual\ da\ tela\ inicial.\r\n\ \r\n\ Adiciona\ o\ bot\u00E3o\ que\ permite\ ao\ \r\n\ jogador\ iniciar\ o\ jogo.\r\n
+comment3.params=
+comment3.target=void\ processarBotoes()
+comment3.text=\r\n\ Processa\ cliques\ no\ bot\u00E3o\ da\ tela.\r\n\ Sobrescreve\ o\ m\u00E9todo\ da\ classe-m\u00E3e\ 'Cutscene'.\r\n
+numComments=4

@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Mapa
+comment0.text=\r\n\ Classe\ abstrata\ para\ cria\u00E7\u00E3o\ de\ mapas.\r\n\ Fornece\ a\ estrutura\ b\u00E1sica\ que\ todas\ as\ fases\ devem\ seguir,\r\n\ obrigando\ as\ subclasses\ a\ implementarem\ carregamento\ de\ HUD,\r\n\ elementos,\ mobs\ e\ cen\u00E1rio.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.0.0\ \r\n\ @since\ 30.11.2025\r\n
+comment1.params=largura\ altura\ px
+comment1.target=Mapa(int,\ int,\ int)
+comment1.text=\r\n\ Construtor\ da\ classe\ Mapa.\r\n\ \r\n\ @param\ largura\ do\ mundo\r\n\ @param\ aaltura\ do\ mundo\r\n\ @param\ tamanho\ dos\ pixels\r\n
+comment2.params=
+comment2.target=void\ carregarHUD()
+comment2.text=\r\n\ Carrega\ o\ HUD\ da\ fase.\r\n
+comment3.params=
+comment3.target=void\ carregarElementos()
+comment3.text=\r\n\ Carrega\ elementos\ do\ mapa,\ como\ moedas,\r\n\ interag\u00EDiveis,\ portas\ etc.\r\n
+comment4.params=
+comment4.target=void\ carregarMobs()
+comment4.text=\r\n\ Carrega\ todos\ os\ mobs/personagens\ m\u00F3veis,\r\n\ como\ inimigos\ e\ jogador.\r\n
+comment5.params=
+comment5.target=void\ carregarCenario()
+comment5.text=\r\n\ Carrega\ o\ cen\u00E1rio\ est\u00E1tico,\r\n\ como\ paredes\ e\ objetos\ do\ ambiente.\r\n
+numComments=6

@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=TelaInstrucoes
+comment0.text=\r\n\ Classe\ que\ representa\ a\ tela\ de\ instru\u00E7\u00F5es\ do\ jogo.\r\n\ \r\n\ Esta\ classe\ exibe\ as\ instru\u00E7\u00F5es\ e\ controles\ do\ jogo\ antes\ de\ iniciar\r\n\ a\ partida.\ O\ jogador\ pode\ ler\ as\ orienta\u00E7\u00F5es\ sobre\ como\ jogar\ e,\ ao\r\n\ pressionar\ Enter,\ inicia\ o\ jogo\ na\ casa\ assombrada.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.0.0\ \r\n\ @since\ 12.11.2025\r\n
+comment1.params=
+comment1.target=TelaInstrucoes()
+comment1.text=\r\n\ Construtor\ da\ classe\ TelaInstrucoes.\r\n\ \r\n\ Cria\ o\ mundo\ de\ instru\u00E7\u00F5es\ com\ dimens\u00F5es\ 1080x700\ pixels,\ carrega\r\n\ a\ imagem\ de\ fundo\ com\ as\ instru\u00E7\u00F5es\ do\ jogo\ e\ inicia\ a\ reprodu\u00E7\u00E3o\r\n\ da\ m\u00FAsica\ ambiente\ da\ tela\ de\ instru\u00E7\u00F5es.\r\n
+comment2.params=
+comment2.target=void\ processarTeclas()
+comment2.text=\r\n\ Verifica\ se\ o\ jogador\ pressionou\ Enter\ para\ iniciar\ o\ jogo.\r\n\ \r\n\ Quando\ a\ tecla\ Enter\ \u00E9\ pressionada,\ transiciona\ da\ tela\ de\ instru\u00E7\u00F5es\r\n\ para\ o\ mundo\ principal\ do\ jogo\ (Casa),\ onde\ a\ partida\ come\u00E7a.\r\n
+numComments=3

@@ -1,0 +1,34 @@
+#BlueJ class context
+comment0.target=HUDFaseDois
+comment0.text=\r\n\ HUD\ espec\u00EDfico\ para\ a\ Fase\ 2.\r\n\ \r\n\ Exibe\ vidas,\ moedas\ e\ um\ timer\ com\ contagem\ regressiva.\r\n\ O\ timer\ pisca\ nos\ \u00FAltimos\ 30\ segundos\ (vermelho\ ->\ cinza).\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.0.0\ \r\n\ @since\ 30.11.2025\r\n
+comment1.params=tempoSegundos
+comment1.target=HUDFaseDois(int)
+comment1.text=\r\n\ Construtor\ do\ HUD\ da\ Fase\ 2.\r\n\ \r\n\ @param\ tempoSegundos\ Tempo\ inicial\ da\ fase\ em\ segundos\r\n
+comment10.params=
+comment10.target=boolean\ isMissaoCumprida()
+comment10.text=\r\n\ Verifica\ se\ a\ miss\u00E3o\ foi\ cumprida.\r\n\ \r\n\ @return\ true\ se\ o\ ant\u00EDdoto\ foi\ coletado\r\n
+comment2.params=
+comment2.target=void\ atualizar()
+comment2.text=\r\n\ Atualiza\ a\ interface\ do\ HUD\ da\ Fase\ 2.\r\n\ Exibe\ vidas\ (esquerda),\ moedas\ (centro)\ e\ timer\ (direita).\r\n\ Atualiza\ o\ timer\ a\ cada\ segundo\ (60\ frames).\r\n
+comment3.params=x\ segundos
+comment3.target=void\ desenharTimerFase2(int,\ int)
+comment3.text=\r\n\ Desenha\ o\ timer\ espec\u00EDfico\ da\ Fase\ 2.\r\n\ Sempre\ vermelho,\ pisca\ quando\ <\=\ 30\ segundos.\r\n\ \r\n\ @param\ x\ Posi\u00E7\u00E3o\ X\ do\ centro\ do\ c\u00EDrculo\r\n\ @param\ segundos\ Tempo\ restante\ em\ segundos\r\n
+comment4.params=
+comment4.target=int\ getTempoRestante()
+comment4.text=\r\n\ Retorna\ o\ tempo\ restante\ em\ segundos.\r\n\ \r\n\ @return\ Tempo\ restante\r\n
+comment5.params=segundos
+comment5.target=void\ setTempoRestante(int)
+comment5.text=\r\n\ Define\ um\ novo\ tempo\ restante.\r\n\ \u00DAtil\ para\ pausar/retomar\ o\ jogo.\r\n\ \r\n\ @param\ segundos\ Novo\ tempo\ em\ segundos\r\n
+comment6.params=
+comment6.target=boolean\ tempoEsgotado()
+comment6.text=\r\n\ Verifica\ se\ o\ tempo\ acabou.\r\n\ \r\n\ @return\ true\ se\ o\ tempo\ chegou\ a\ zero\r\n
+comment7.params=
+comment7.target=boolean\ deveMorrerPorTempo()
+comment7.text=\r\n\ Verifica\ se\ o\ jogador\ deve\ morrer\ por\ tempo\ esgotado.\r\n\ \r\n\ Retorna\ true\ apenas\ se\ o\ tempo\ acabou\ E\ o\ ant\u00EDdoto\ n\u00E3o\ foi\ coletado,\r\n\ indicando\ que\ o\ jogador\ falhou\ na\ miss\u00E3o.\r\n\ \r\n\ @return\ true\ se\ deve\ processar\ Game\ Over\ por\ tempo\r\n
+comment8.params=
+comment8.target=void\ reiniciarTimer()
+comment8.text=\r\n\ Reinicia\ o\ timer\ para\ o\ tempo\ inicial.\r\n
+comment9.params=cumprida
+comment9.target=void\ setMissaoCumprida(boolean)
+comment9.text=\r\n\ Define\ o\ estado\ de\ miss\u00E3o\ cumprida.\r\n\ \r\n\ Quando\ ativado,\ o\ cron\u00F4metro\ para\ de\ contar\ e\ fica\ verde,\r\n\ indicando\ que\ o\ jogador\ coletou\ o\ ant\u00EDdoto\ com\ sucesso.\r\n\ \r\n\ @param\ cumprida\ true\ para\ ativar\ o\ estado\ de\ vit\u00F3ria\r\n
+numComments=11

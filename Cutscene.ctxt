@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Cutscene
+comment0.text=\r\n\ Classe\ base\ abstrata\ para\ todas\ as\ telas\ do\ jogo\ FOX\u00B3.\r\n\ \r\n\ Centraliza\ comportamentos\ comuns\:\ configura\u00E7\u00E3o\ de\ fundo,\ \u00E1udio,\r\n\ controle\ de\ bot\u00F5es\ e\ navega\u00E7\u00E3o\ entre\ telas.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 3.0.0\ \r\n\ @since\ 02.12.2025\r\n
+comment1.params=
+comment1.target=Cutscene()
+comment1.text=\r\n\ Construtor\ base\ para\ telas\ com\ dimens\u00F5es\ padr\u00E3o.\r\n
+comment2.params=largura\ altura
+comment2.target=Cutscene(int,\ int)
+comment2.text=\r\n\ Construtor\ base\ para\ telas\ com\ dimens\u00F5es\ customizadas.\r\n
+comment3.params=nomeImagem
+comment3.target=void\ configurarFundo(java.lang.String)
+comment3.text=\r\n\ Configura\ o\ fundo\ da\ tela\ com\ a\ imagem\ especificada.\r\n\ \r\n\ @param\ nomeImagem\ Nome\ do\ arquivo\ de\ imagem\ no\ projeto\r\n
+comment4.params=nomeMusica\ volume
+comment4.target=void\ tocarMusica(java.lang.String,\ int)
+comment4.text=\r\n\ Toca\ uma\ m\u00FAsica\ com\ volume\ customizado.\r\n\ \r\n\ @param\ nomeMusica\ Nome\ do\ arquivo\ de\ m\u00FAsica\r\n\ @param\ volume\ Volume\ desejado\ (0-100)\r\n
+comment5.params=
+comment5.target=void\ processarBotoes()
+comment5.text=\r\n\ Processa\ os\ bot\u00F5es\ pressionados,\ as\ sublclasses,\r\n\ se\ necess\u00E1rio,\ devem\ sobreeescrever.\r\n
+comment6.params=
+comment6.target=void\ processarTeclas()
+comment6.text=\r\n\ Porcessa\ as\ teclas\ pressionadas,\ as\ subclasses,\r\n\ se\ necess\u00E1rio,\ devem\ sobreescrever.\r\n
+comment7.params=
+comment7.target=void\ act()
+comment7.text=\r\n\ M\u00E9todo\ act()\ padr\u00E3o\ para\ todas\ as\ telas.\r\n
+numComments=8

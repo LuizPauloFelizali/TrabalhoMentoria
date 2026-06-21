@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=ItemInterativo
+comment0.text=\r\n\ Classe\ abstrata\ que\ permite\ a\ implementa\u00E7\u00E3o\r\n\ de\ subclasses\ interag\u00EDveis.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.0.0\ \r\n\ @since\ 02.12.2025\r\n
+comment1.params=largura\ altura
+comment1.target=ItemInterativo(int,\ int)
+comment1.text=\r\n\ Contrutor\ da\ classe.\r\n
+comment2.params=
+comment2.target=void\ criarHitbox()
+comment2.text=\ \r\n\ Cria\ a\ hitbox\ padr\u00E3o\ invis\u00EDvel\ para\ os\ iteis.\r\n
+comment3.params=
+comment3.target=void\ act()
+comment4.params=
+comment4.target=boolean\ isJogadorPerto()
+comment4.text=\r\n\ Verifica\ se\ h\u00E1\ jogador\ por\ perto.\r\n
+comment5.params=mensagem
+comment5.target=void\ investigar(Mensagem)
+comment5.text=\ \r\n\ M\u00E9todo\ abstrato,\ para\ cara\ classe\ implement\u00E1-lo.\r\n
+numComments=6

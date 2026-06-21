@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=BotaoGetBack
+comment0.text=\r\n\ Classe\ que\ representa\ o\ bot\u00E3o\ de\ retorno\ ao\ menu\ principal.\r\n\ \r\n\ Este\ bot\u00E3o\ \u00E9\ exibido\ na\ tela\ de\ vit\u00F3ria\ (TelaEscapou)\ e\ permite\ que\r\n\ o\ jogador\ retorne\ ao\ menu\ inicial\ ap\u00F3s\ completar\ o\ jogo.\ Herda\ todo\r\n\ o\ comportamento\ visual\ e\ de\ intera\u00E7\u00E3o\ da\ classe\ Botao.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.0.0\ \r\n\ @since\ 12.11.2025\r\n
+comment1.params=
+comment1.target=BotaoGetBack()
+comment1.text=\r\n\ Construtor\ da\ classe\ BotaoGetBack.\r\n\ \r\n\ Inicializa\ o\ bot\u00E3o\ carregando\ a\ imagem\ espec\u00EDfica\ do\ bot\u00E3o\ get\ back.\r\n\ Todo\ o\ comportamento\ de\ hover\ e\ clique\ \u00E9\ herdado\ da\ classe\ Botao.\r\n
+numComments=2

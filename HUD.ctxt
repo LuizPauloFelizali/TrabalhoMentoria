@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=HUD
+comment0.text=\r\n\ Classe\ base\ para\ o\ HUD\ (Head-Up\ Display)\ do\ jogo.\r\n\ \r\n\ Define\ a\ estrutura\ comum\ e\ m\u00E9todos\ auxiliares\ para\ renderiza\u00E7\u00E3o\r\n\ de\ elementos\ visuais\ do\ HUD.\ Classes\ derivadas\ sobrescrevem\ o\r\n\ m\u00E9todo\ atualizar()\ para\ implementar\ elementos\ espec\u00EDficos\ de\ cada\ fase.\r\n\ \r\n\ Esta\ classe\ pode\ ser\ usada\ diretamente\ ou\ estendida.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.0.0\ \r\n\ @since\ 30.11.2025\r\n
+comment1.params=
+comment1.target=HUD()
+comment1.text=\r\n\ Construtor\ da\ classe\ base\ HUD.\r\n\ Inicializa\ a\ imagem\ base.\r\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ M\u00E9todo\ act()\ executado\ continuamente\ pelo\ Greenfoot.\r\n\ Atualiza\ o\ HUD\ a\ cada\ frame.\r\n
+comment3.params=
+comment3.target=void\ atualizar()
+comment3.text=\r\n\ Atualiza\ a\ interface\ do\ HUD.\r\n\ Este\ m\u00E9todo\ pode\ ser\ sobrescrito\ pelas\ subclasses\ para\r\n\ implementar\ comportamentos\ espec\u00EDficos\ de\ cada\ fase.\r\n\ \r\n\ Implementa\u00E7\u00E3o\ padr\u00E3o\:\ exibe\ vidas,\ moedas\ e\ chave.\r\n
+comment4.params=x
+comment4.target=void\ desenharVidas(int)
+comment4.text=\r\n\ Desenha\ o\ indicador\ de\ vidas\ na\ posi\u00E7\u00E3o\ especificada.\r\n\ \r\n\ @param\ x\ Posi\u00E7\u00E3o\ X\ do\ centro\ do\ c\u00EDrculo\r\n
+comment5.params=x
+comment5.target=void\ desenharMoedas(int)
+comment5.text=\r\n\ Desenha\ o\ indicador\ de\ moedas\ na\ posi\u00E7\u00E3o\ especificada.\r\n\ \r\n\ @param\ x\ Posi\u00E7\u00E3o\ X\ do\ centro\ do\ c\u00EDrculo\r\n
+comment6.params=x
+comment6.target=void\ desenharChave(int)
+comment6.text=\r\n\ Desenha\ o\ indicador\ de\ chave\ na\ posi\u00E7\u00E3o\ especificada.\r\n\ \r\n\ @param\ x\ Posi\u00E7\u00E3o\ X\ do\ centro\ do\ c\u00EDrculo\r\n
+comment7.params=x\ segundos
+comment7.target=void\ desenharTimer(int,\ int)
+comment7.text=\r\n\ Desenha\ um\ timer\ na\ posi\u00E7\u00E3o\ especificada.\r\n\ \r\n\ @param\ x\ Posi\u00E7\u00E3o\ X\ do\ centro\ do\ c\u00EDrculo\r\n\ @param\ segundos\ Tempo\ restante\ em\ segundos\r\n
+numComments=8

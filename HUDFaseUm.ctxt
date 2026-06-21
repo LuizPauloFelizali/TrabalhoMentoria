@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=HUDFaseUm
+comment0.text=\r\n\ HUD\ espec\u00EDfico\ para\ a\ Fase\ 1.\r\n\ \r\n\ Exibe\ vidas,\ moedas\ e\ se\ o\ jogador\ possui\ a\ chave,\ cinza\ para\ 'n\u00E3o'\ e\ verde\ para\ 'sim'.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.0.0\ \r\n\ @since\ 30.11.2025\r\n
+comment1.params=
+comment1.target=void\ atualizar()
+comment1.text=\r\n\ Atualiza\ a\ interface\ do\ HUD\ da\ Fase\ 1.\r\n\ Exibe\ vidas\ (esquerda),\ moedas\ (centro)\ e\ chave\ (direita).\r\n
+numComments=2

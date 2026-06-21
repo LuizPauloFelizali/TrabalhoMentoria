@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=MapaCasa
+comment0.text=\r\n\ Classe\ principal\ do\ mundo\ do\ jogo,\ representando\ a\ casa\ assombrada\ onde\ ocorre\ a\ a\u00E7\u00E3o.\r\n\ \r\n\ Esta\ classe\ \u00E9\ respons\u00E1vel\ por\:\r\n\ -\ Inicializar\ o\ cen\u00E1rio\ do\ jogo\ com\ posicionamento\ aleat\u00F3rio\ do\ ba\u00FA\r\n\ -\ Gerenciar\ a\ m\u00FAsica\ de\ fundo\ (normal\ e\ de\ persegui\u00E7\u00E3o)\r\n\ -\ Carregar\ todos\ os\ elementos\ do\ jogo\ (mobs,\ HUD,\ paredes,\ pistas)\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 1.0.0\ \r\n\ @since\ 12.11.2025\r\n
+comment1.params=
+comment1.target=MapaCasa()
+comment1.text=\r\n\ Construtor\ da\ classe\ Casa.\r\n\ \r\n\ Inicializa\ o\ mundo\ do\ jogo\ com\ dimens\u00F5es\ 1080x700\ pixels\ e\ carrega\ todos\r\n\ os\ elementos\ necess\u00E1rios\:\ cen\u00E1rio,\ mobs,\ HUD,\ pistas\ e\ sistema\ de\ \u00E1udio.\r\n\ A\ posi\u00E7\u00E3o\ do\ ba\u00FA\ \u00E9\ determinada\ aleatoriamente\ no\ in\u00EDcio,\ com\ um\ sistema\r\n\ de\ trocas\ de\ cen\u00E1rio.\r\n
+comment2.params=num
+comment2.target=void\ prepararBaus(int)
+comment2.text=\r\n\ Prepara\ o\ cen\u00E1rio\ de\ fundo\ com\ uma\ das\ tr\u00EAs\ poss\u00EDveis\ posi\u00E7\u00F5es\ do\ ba\u00FA.\r\n\ \r\n\ O\ ba\u00FA\ pode\ aparecer\ em\ tr\u00EAs\ localiza\u00E7\u00F5es\ diferentes\:\r\n\ -\ Escrit\u00F3rio\ (num\ \=\ 1)\r\n\ -\ Sala\ do\ esqueleto\ (num\ \=\ 2)\r\n\ -\ Sala\ do\ caldeir\u00E3o\ (num\ \=\ 0)\r\n\ \r\n\ @param\ num\ N\u00FAmero\ aleat\u00F3rio\ (0-2)\ que\ determina\ qual\ imagem\ de\ fundo\ carregar\r\n
+comment3.params=
+comment3.target=void\ carregarHUD()
+comment3.text=\r\n\ Carrega\ o\ HUD\ (Head-Up\ Display)\ do\ jogo.\r\n\ \r\n\ Reseta\ o\ estado\ do\ jogo\ para\ valores\ iniciais\ e\ adiciona\ o\ objeto\r\n\ HUD\ na\ posi\u00E7\u00E3o\ superior\ esquerda\ da\ tela\ para\ exibir\ vidas\ e\ moedas.\r\n
+comment4.params=
+comment4.target=void\ carregarCenario()
+comment4.text=\ \r\n\ Carrega\ os\ limites\ do\ cen\u00E1rio\ (as\ paredes).\ \r\n
+comment5.params=
+comment5.target=void\ carregarPatrulha()
+comment5.text=\r\n\ Carrega\ todos\ os\ pontos\ de\ patrulha\ do\ Sequestrador\ no\ mapa.\r\n\ \r\n\ Adiciona\ 39\ pontos\ estrategicamente\ posicionados\ que\ formam\ o\ caminho\r\n\ de\ patrulha\ que\ o\ Sequestrador\ percorre\ quando\ n\u00E3o\ est\u00E1\ perseguindo\r\n\ o\ jogador.\ Estes\ pontos\ cobrem\ toda\ a\ casa\ de\ forma\ eficiente\ e\r\n\ foram\ posicionados\ de\ maneira\ estrat\u00E9gica.\r\n
+comment6.params=
+comment6.target=void\ carregarElementos()
+comment6.text=\r\n\ Carrega\ o\ ba\u00FA,\ porta\ de\ fuga,\ cartas\ (pistas)\ e\ moedas\ no\ mapa.\r\n\ \r\n\ A\ posi\u00E7\u00E3o\ destes\ elementos\ varia\ de\ acordo\ com\ o\ valor\ de\ numEnigma,\r\n\ garantindo\ que\ o\ jogador\ encontre\ o\ ba\u00FA\ em\ diferentes\ localiza\u00E7\u00F5es\r\n\ a\ cada\ partida.\ As\ cartas\ e\ moedas\ s\u00E3o\ sempre\ posicionadas\ nos\ mesmos\r\n\ locais\ para\ manter\ a\ consist\u00EAncia\ do\ design\ de\ n\u00EDveis.\r\n
+comment7.params=
+comment7.target=void\ carregarMobs()
+comment7.text=\r\n\ Carrega\ todos\ os\ mobs\ (personagens\ m\u00F3veis)\ no\ jogo.\r\n\ \r\n\ Todos\ os\ mobs\ s\u00E3o\ posicionados\ de\ forma\ a\ criar\ um\ in\u00EDcio\ tranquilo\ e\r\n\ um\ meio-fim\ desafiador.\r\n
+numComments=8

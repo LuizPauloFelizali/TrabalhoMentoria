@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=ProjetilArmaBoa
+comment0.text=\r\n\ Proj\u00E9til\ da\ arma\ melhorada\ do\ jogador.\r\n\ \r\n\ Representa\ o\ disparo\ do\ jogador\ ap\u00F3s\ obter\ upgrade\ de\ arma.\r\n\ Oferece\ dano\ dobrado\ e\ maior\ velocidade\ em\ compara\u00E7\u00E3o\ com\r\n\ a\ arma\ b\u00E1sica,\ mantendo\ a\ precis\u00E3o\ de\ rastreamento\ do\ mouse.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 1.2.0\ \r\n\ @since\ 01.12.2025\r\n
+comment1.params=dono\ mouseX\ mouseY
+comment1.target=ProjetilArmaBoa(Player,\ int,\ int)
+comment1.text=\r\n\ Construtor\ para\ proj\u00E9til\ direcionado\ pelo\ mouse.\r\n\ \r\n\ @param\ dono\ Jogador\ que\ disparou\r\n\ @param\ mouseX\ Coordenada\ X\ do\ cursor\ do\ mouse\r\n\ @param\ mouseY\ Coordenada\ Y\ do\ cursor\ do\ mouse\r\n
+comment2.params=dono\ direcao
+comment2.target=ProjetilArmaBoa(Player,\ int)
+comment2.text=\r\n\ Construtor\ alternativo\ para\ dire\u00E7\u00E3o\ fixa.\r\n\ \r\n\ @param\ dono\ Jogador\ que\ disparou\r\n\ @param\ direcao\ Dire\u00E7\u00E3o\ fixa\ do\ disparo\ (0-3)\r\n
+comment3.params=mundo
+comment3.target=void\ addedToWorld(greenfoot.World)
+comment3.text=\r\n\ Configura\ movimento\ final\ quando\ adicionado\ ao\ mundo.\r\n\ \r\n\ @param\ mundo\ Mundo\ ao\ qual\ o\ proj\u00E9til\ foi\ adicionado\r\n
+comment4.params=
+comment4.target=void\ carregarSprites()
+comment4.text=\r\n\ Carrega\ a\ sprite\ espec\u00EDfica\ da\ arma\ boa.\r\n\ \r\n\ REQUER\ arquivo\ "projetil_bom.png"\ no\ diret\u00F3rio\ de\ imagens.\r\n\ Redimensiona\ para\ tamanho\ padr\u00E3o\ (12x12\ pixels).\r\n
+comment5.params=
+comment5.target=int\ getCooldown()
+comment5.text=\r\n\ Getter\ para\ o\ cooldown\ da\ cadencia.\r\n
+numComments=6

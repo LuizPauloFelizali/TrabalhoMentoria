@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=PortaFuga
+comment0.text=\r\n\ Classe\ que\ representa\ a\ porta\ de\ fuga\ final\ do\ jogo.\r\n\ \r\n\ Atua\ como\ um\ ponto\ de\ intera\u00E7\u00E3o\ invis\u00EDvel\ com\ hitbox\ ampliada\ (40x50\ pixels)\r\n\ para\ facilitar\ a\ intera\u00E7\u00E3o\ do\ jogador.\ A\ porta\ permanece\ visualmente\ invis\u00EDvel\r\n\ mas\ possui\ uma\ \u00E1rea\ de\ colis\u00E3o\ generosa\ que\ permite\ ao\ jogador\ encontr\u00E1-la\r\n\ e\ interagir\ mais\ facilmente\ no\ cen\u00E1rio.\r\n\ \r\n\ @author\ FOX\u00B3\r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 1.0.0\r\n\ @since\ 12.11.2025\r\n
+comment1.params=
+comment1.target=PortaFuga()
+comment1.text=\r\n\ Construtor\ da\ classe,\ passa\ as\ dimens\u00F5es\ \r\n\ da\ hitbox\ por\ par\u00E2metro\ para\ a\ classe-ma\u00E3e\r\n
+comment2.params=
+comment2.target=boolean\ requisitosAtendidos()
+comment2.text=\r\n\ Confirma\ se\ o\ jogador\ pode\ mesmo\ acessar\ a\ sa\u00EDda,\r\n\ atrav\u00E9s\ de\ um\ retorno\ que\ garante\ que\ o\ jogador\r\n\ possui\ a\ chave.\r\n
+comment3.params=mensagem
+comment3.target=void\ usarPassagem(Mensagem)
+comment3.text=\r\n\ Intera\u00E7\u00E3o\ player/porta,\ para\ acessar\ a\ pr\u00F3xima\ tela\ de\ \r\n\ gameplay.\r\n
+comment4.params=mensagem
+comment4.target=void\ requisitosFaltando(Mensagem)
+comment4.text=\r\n\ Alerta\ o\ jogador\ sobre\ a\ falta\ dos\ requisitos\ m\u00EDnimos\ para\ \r\n\ acessar\ a\ sa\u00EDda.\r\n\ \r\n\ @param\ mensagem\ que\ dever\u00E1\ aparecer\ ao\ jogador.\r\n
+numComments=5

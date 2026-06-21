@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=TelaVitoria
+comment0.text=\r\n\ Classe\ que\ representa\ a\ tela\ inicial/menu\ principal\ do\ jogo.\r\n\ \r\n\ Esta\ classe\ \u00E9\ a\ tela\ de\ vit\u00F3ria\ do\ personagem,\ significa\ que\ \r\n\ ele\ resolveu\ todas\ puzzles\ e\ derrotou\ todos\ os\ MOB's,\ ele\ tem\r\n\ a\ op\u00E7\u00E3o\ de\ retornar\ a\ TelaStart.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 1.0.0\ \r\n\ @since\ 01.12.2025\r\n
+comment1.params=
+comment1.target=TelaVitoria()
+comment1.text=\r\n\ Construtor\ da\ classe\ TelaStart.\r\n\ \r\n\ Cria\ o\ mundo\ inicial\ com\ dimens\u00F5es\ 1080x700\ pixels,\ configura\ o\r\n\ volume\ do\ \u00E1udio\ e\ prepara\ a\ interface\ visual\ com\ a\ tela\ de\ vit\u00F3ria\r\n\ e\ bot\u00E3o\ de\ restart.\r\n
+comment2.params=
+comment2.target=void\ preparar()
+comment2.text=\r\n\ Prepara\ a\ interface\ visual\ da\ tela\ inicial.\r\n\ \r\n\ Adicionao\ bot\u00E3o\ que\ permite\ ao\ jogador\ \r\n\ iniciar\ o\ jogo.\ E\ o\ HUD\ de\ estat\u00EDsticas.\r\n
+comment3.params=
+comment3.target=void\ processarBotoes()
+comment3.text=\r\n\ Sobreescreve\ o\ processamento\ de\ bot\u00F5es\ que\r\n\ fazem\ a\ transi\u00E7\u00E3o\ de\ cen\u00E1rio\r\n
+numComments=4

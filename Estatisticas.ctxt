@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Estatisticas
+comment0.text=\r\n\ HUD\ especializado\ para\ a\ tela\ de\ vit\u00F3ria.\r\n\ Exibe\ as\ estat\u00EDsticas\ finais\ da\ run\ de\ forma\ visual\ e\ atrativa.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 1.0.0\ \r\n\ @since\ 03.12.2025\r\n
+comment1.params=
+comment1.target=Estatisticas()
+comment1.text=\r\n\ Construtor\ do\ HUD\ de\ vit\u00F3ria.\r\n\ Inicializa\ e\ desenha\ todas\ as\ estat\u00EDsticas.\r\n
+comment2.params=
+comment2.target=void\ desenharEstatisticas()
+comment2.text=\r\n\ Desenha\ o\ painel\ completo\ de\ estat\u00EDsticas\ da\ vit\u00F3ria.\r\n
+comment3.params=y
+comment3.target=void\ desenharEstatisticaTempo(int)
+comment3.text=\r\n\ Desenha\ a\ estat\u00EDstica\ do\ tempo\ de\ jogo.\r\n\ \r\n\ @param\ y\ Posi\u00E7\u00E3o\ vertical\r\n
+comment4.params=y
+comment4.target=void\ desenharEstatisticaVidas(int)
+comment4.text=\r\n\ Desenha\ a\ estat\u00EDstica\ de\ vidas\ restantes.\r\n\ \r\n\ @param\ y\ Posi\u00E7\u00E3o\ vertical\r\n
+comment5.params=y
+comment5.target=void\ desenharEstatisticaMoedas(int)
+comment5.text=\r\n\ Desenha\ a\ estat\u00EDstica\ de\ moedas\ coletadas.\r\n\ \r\n\ @param\ y\ Posi\u00E7\u00E3o\ vertical\r\n
+comment6.params=x\ y\ cor\ simbolo
+comment6.target=void\ desenharIconeGrande(int,\ int,\ greenfoot.Color,\ java.lang.String)
+comment6.text=\r\n\ Desenha\ um\ \u00EDcone\ circular\ grande\ para\ cada\ estat\u00EDstica.\r\n\ \r\n\ @param\ x\ Posi\u00E7\u00E3o\ X\ do\ centro\r\n\ @param\ y\ Posi\u00E7\u00E3o\ Y\ do\ centro\r\n\ @param\ cor\ Cor\ do\ c\u00EDrculo\r\n\ @param\ simbolo\ S\u00EDmbolo\ a\ ser\ desenhado\ (\u23F1,\ \u2665,\ $)\r\n
+comment7.params=x\ y
+comment7.target=void\ desenharCoracoes(int,\ int)
+comment7.text=\r\n\ Desenha\ cora\u00E7\u00F5es\ visuais\ representando\ as\ vidas\ restantes.\r\n\ \r\n\ @param\ x\ Posi\u00E7\u00E3o\ X\ inicial\r\n\ @param\ y\ Posi\u00E7\u00E3o\ Y\r\n
+numComments=8

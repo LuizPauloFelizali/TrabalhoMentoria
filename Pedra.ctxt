@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Pedra
+comment0.text=\r\n\ Classe\ que\ representa\ uma\ pedra\ como\ obst\u00E1culo\ no\ jogo.\r\n\ \r\n\ Cria\ um\ obst\u00E1culo\ f\u00EDsico\ que\ impede\ a\ passagem\ de\ personagens\ e\r\n\ outros\ Actors\ do\ jogo.\ Diferente\ das\ paredes\ invis\u00EDveis,\ as\ pedras\r\n\ s\u00E3o\ vis\u00EDveis\ e\ fazem\ parte\ do\ cen\u00E1rio\ da\ floresta\ na\ Fase\ 2.\r\n\ \r\n\ Possui\ hitbox\ circular\ customiz\u00E1vel,\ menor\ que\ a\ imagem\ visual.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.1.0\ \r\n\ @since\ 03.12.2025\r\n
+comment1.params=
+comment1.target=Pedra()
+comment1.text=\r\n\ Construtor\ padr\u00E3o\ da\ classe\ Pedra.\r\n\ \r\n\ Inicializa\ a\ pedra\ com\ tamanho\ padr\u00E3o\ e\ carrega\ a\ imagem\r\n\ correspondente\ do\ diret\u00F3rio\ de\ recursos.\r\n
+comment2.params=tamanho
+comment2.target=Pedra(int)
+comment2.text=\r\n\ Construtor\ com\ tamanho\ personalizado.\r\n\ \r\n\ Permite\ criar\ pedras\ de\ diferentes\ tamanhos\ para\ variar\r\n\ os\ obst\u00E1culos\ no\ cen\u00E1rio.\r\n\ \r\n\ @param\ tamanho\ Tamanho\ desejado\ para\ a\ pedra\ em\ pixels\r\n
+comment3.params=pontoX\ pontoY
+comment3.target=boolean\ pontoEstaDentro(int,\ int)
+comment3.text=\r\n\ Verifica\ se\ um\ ponto\ espec\u00EDfico\ est\u00E1\ dentro\ da\ hitbox\ circular\ da\ pedra.\r\n\ \r\n\ Este\ m\u00E9todo\ \u00E9\ usado\ pelo\ sistema\ de\ colis\u00E3o\ baseado\ em\ offset.\r\n\ \r\n\ @param\ pontoX\ Posi\u00E7\u00E3o\ X\ do\ ponto\ a\ verificar\r\n\ @param\ pontoY\ Posi\u00E7\u00E3o\ Y\ do\ ponto\ a\ verificar\r\n\ @return\ true\ se\ o\ ponto\ est\u00E1\ dentro\ da\ hitbox\ circular,\ false\ caso\ contr\u00E1rio\r\n
+comment4.params=
+comment4.target=int\ getRaioHitbox()
+comment4.text=\r\n\ Retorna\ o\ raio\ da\ hitbox\ circular.\r\n\ \r\n\ @return\ Raio\ da\ hitbox\ em\ pixels\r\n
+numComments=5

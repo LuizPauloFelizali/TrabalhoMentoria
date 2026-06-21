@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Antidoto
+comment0.text=\r\n\ Classe\ que\ representa\ o\ ant\u00EDdoto\ colet\u00E1vel\ na\ Fase\ 2.\r\n\ \r\n\ O\ ant\u00EDdoto\ \u00E9\ o\ objetivo\ principal\ da\ Fase\ 2.\ Quando\ o\ jogador\r\n\ o\ coleta,\ o\ desafio\ \u00E9\ completado\:\ o\ cron\u00F4metro\ zera\ e\ fica\ verde,\r\n\ indicando\ sucesso\ na\ miss\u00E3o.\ Este\ item\ \u00E9\ \u00FAnico\ e\ sua\ coleta\ \r\n\ representa\ a\ vit\u00F3ria\ na\ fase.\r\n\ \r\n\ Utiliza\ uma\ imagem\ m\u00EDnima\ para\ detec\u00E7\u00E3o\ de\ colis\u00E3o\ enquanto\r\n\ mant\u00E9m\ a\ est\u00E9tica\ do\ cen\u00E1rio\ limpa.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 1.0.0\ \r\n\ @since\ 30.11.2025\r\n
+comment1.params=
+comment1.target=Antidoto()
+comment1.text=\r\n\ Construtor\ da\ classe\ Antidoto.\r\n\ \r\n\ Inicializa\ o\ objeto\ com\ uma\ \u00E1rea\ de\ colis\u00E3o\ m\u00EDnima\ para\ \r\n\ detec\u00E7\u00E3o\ pelo\ jogador,\ mantendo\ a\ interface\ visual\ limpa.\r\n\ Hitbox\ de\ 40x50\ pixels\ para\ facilitar\ a\ intera\u00E7\u00E3o.\r\n
+comment2.params=mensagem\ hud
+comment2.target=void\ investigarAntidoto(Mensagem,\ HUDFaseDois)
+comment2.text=\r\n\ Processa\ a\ coleta\ do\ ant\u00EDdoto\ pelo\ jogador.\r\n\ \r\n\ Exibe\ mensagem\ de\ sucesso,\ reproduz\ efeito\ sonoro\ de\ vit\u00F3ria,\r\n\ zera\ o\ cron\u00F4metro\ e\ muda\ sua\ cor\ para\ verde\ (indicando\ conclus\u00E3o),\r\n\ e\ remove\ o\ ant\u00EDdoto\ do\ mundo.\ A\ coleta\ do\ ant\u00EDdoto\ representa\r\n\ a\ vit\u00F3ria\ na\ Fase\ 2.\r\n\ \r\n\ @param\ mensagem\ Sistema\ de\ mensagens\ para\ exibir\ feedback\ ao\ jogador\r\n\ @param\ hud\ HUD\ da\ Fase\ 2\ para\ manipular\ o\ cron\u00F4metro\r\n
+comment3.params=mensagem
+comment3.target=void\ mensagemColetarAntidoto(Mensagem)
+comment3.text=\r\n\ Exibe\ mensagem\ informativa\ sobre\ a\ coleta\ do\ ant\u00EDdoto.\r\n\ \r\n\ Informa\ ao\ jogador\ que\ ele\ completou\ o\ objetivo\ da\ fase\r\n\ e\ deve\ procurar\ a\ sa\u00EDda\ para\ finalizar\ a\ miss\u00E3o.\r\n\ \r\n\ @param\ mensagem\ Sistema\ de\ mensagens\ do\ jogo\r\n
+comment4.params=hud
+comment4.target=void\ zerarCronometro(HUDFaseDois)
+comment4.text=\r\n\ Zera\ o\ cron\u00F4metro\ e\ muda\ sua\ cor\ para\ verde.\r\n\ \r\n\ Define\ o\ tempo\ restante\ como\ 0\ e\ ativa\ o\ estado\ de\ "miss\u00E3o\ cumprida"\r\n\ no\ HUD,\ fazendo\ o\ cron\u00F4metro\ ficar\ verde\ permanentemente\ para\r\n\ indicar\ que\ o\ jogador\ completou\ o\ objetivo\ principal.\r\n\ \r\n\ @param\ hud\ HUD\ da\ Fase\ 2\ contendo\ o\ cron\u00F4metro\r\n
+numComments=5

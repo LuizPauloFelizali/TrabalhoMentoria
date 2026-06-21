@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=TelaFuga
+comment0.text=\r\n\ Classe\ que\ representa\ a\ tela\ de\ vit\u00F3ria\ do\ jogo.\r\n\ \r\n\ Esta\ classe\ \u00E9\ exibida\ quando\ o\ jogador\ consegue\ escapar\ da\ casa\ assombrada\r\n\ com\ sucesso.\ Mostra\ uma\ tela\ de\ congratula\u00E7\u00F5es\ e\ reproduz\ uma\ m\u00FAsica\ de\r\n\ celebra\u00E7\u00E3o.\ O\ jogador\ pode\ retornar\ ao\ menu\ principal\ atrav\u00E9s\ do\ bot\u00E3o.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.0.0\ \r\n\ @since\ 12.11.2025\r\n
+comment1.params=
+comment1.target=TelaFuga()
+comment1.text=\r\n\ Construtor\ da\ classe\ TelaFuga.\r\n\ \r\n\ Cria\ o\ mundo\ de\ vit\u00F3ria\ utilizando\ a\ classe\ base\ 'Cuscene',\r\n\ inicia\ a\ reprodu\u00E7\u00E3o\ da\ m\u00FAsica\ de\ celebra\u00E7\u00E3o\ com\ volume\ customizado\r\n\ e\ prepara\ a\ interface\ visual\ com\ a\ tela\ de\ sucesso\ e\ bot\u00F5es.\r\n
+comment2.params=
+comment2.target=void\ preparar()
+comment2.text=\r\n\ Prepara\ a\ interface\ visual\ da\ tela\ de\ vit\u00F3ria.\r\n\ \r\n\ Configura\ o\ fundo\ com\ a\ imagem\ de\ sucesso\ e\ adiciona\ os\ bot\u00F5es\r\n\ que\ permitem\ ao\ jogador\ retornar\ ao\ menu\ principal\ ou\ avan\u00E7ar\r\n\ para\ a\ pr\u00F3xima\ fase.\r\n
+comment3.params=
+comment3.target=void\ processarBotoes()
+comment3.text=\r\n\ Processa\ cliques\ nos\ bot\u00F5es\ da\ tela.\r\n\ Sobrescreve\ o\ m\u00E9todo\ da\ classe-m\u00E3e\ 'Cutscene'.\r\n
+numComments=4

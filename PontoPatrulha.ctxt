@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=PontoPatrulha
+comment0.text=\r\n\ Classe\ que\ representa\ um\ ponto\ de\ patrulha\ para\ o\ Sequestrador.\r\n\ \r\n\ S\u00E3o\ pontos\ que\ ao\ serem\ utilizados\ em\ conjuunto\r\n\ formam\ uma\ rota\ a\ ser\ seguida.\r\n\ Eles\ s\u00E3o\ seguidos\ pelo\ Sequestrador\ enquanto\ o\ \r\n\ jogador\ n\u00E3o\ foi\ avistado.\ Ao\ perder\ o\ jogador\ de\r\n\ vista\ e\ sair\ de\ uma\ persegui\u00E7\u00E3o,\ o\ Sequestrador\ \r\n\ retoma\ o\ PontoPatrulha\ mais\ pr\u00F3ximo.\r\n\ \r\n\ @author\ FOX\u00B3\r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\ \ \r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 1.0.0\r\n\ @since\ 12.11.2025\r\n
+comment1.params=
+comment1.target=PontoPatrulha()
+comment1.text=\r\n\ Construtor\ da\ classe\ PontoPatrulha.\r\n\ \r\n\ Cria\ um\ ator\ completamente\ transparente\ com\ uma\ imagem\r\n\ m\u00EDnima\ de\ 1x1\ pixel,\ otimizada\ para\ desempenho.\r\n
+numComments=2

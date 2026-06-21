@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Botao
+comment0.text=\r\n\ Classe\ que\ representa\ o\ bot\u00E3o\ de\ retorno\ ao\ menu\ principal.\r\n\ \r\n\ Este\ bot\u00E3o\ \u00E9\ exibido\ na\ tela\ de\ vit\u00F3ria\ (TelaEscapou)\ e\ permite\ que\r\n\ o\ jogador\ retorne\ ao\ menu\ inicial\ ap\u00F3s\ completar\ o\ jogo.\ Implementa\r\n\ feedback\ visual\ ao\ passar\ o\ mouse\ (hover)\ aumentando\ levemente\ de\ tamanho.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 1.0.0\ \r\n\ @since\ 12.11.2025\r\n
+comment1.params=nomeArquivoImagem
+comment1.target=Botao(java.lang.String)
+comment1.text=\r\n\ Construtor\ da\ classe\ Botao.\r\n\ \r\n\ Inicializa\ o\ bot\u00E3o\ recebendo\ o\ arquivo\ da\ imagem\r\n\ por\ par\u00E2metro\ e\ preparando\ as\ vers\u00F5es\r\n\ normal\ e\ hover\ (com\ mouse\ sobre)\ do\ bot\u00E3o.\r\n\ \r\n\ @param\ nome\ do\ arquivo\ que\ contem\ a\ imagem.\r\n
+comment2.params=
+comment2.target=void\ prepararImagens()
+comment2.text=\r\n\ Prepara\ as\ imagens\ do\ bot\u00E3o\ em\ seus\ diferentes\ estados\ visuais.\r\n\ \r\n\ Redimensiona\ a\ imagem\ original\ para\ 20%\ do\ tamanho\ e\ cria\ uma\r\n\ vers\u00E3o\ ampliada\ (110%\ do\ tamanho\ redimensionado)\ para\ o\ efeito\r\n\ hover\ quando\ o\ mouse\ passar\ sobre\ o\ bot\u00E3o.\r\n
+comment3.params=
+comment3.target=void\ act()
+comment3.text=\r\n\ M\u00E9todo\ act()\ executado\ continuamente.\r\n\ \r\n\ Monitora\ os\ eventos\ do\ mouse\ para\:\r\n\ -\ Aplicar\ efeito\ visual\ quando\ o\ mouse\ entra\ no\ bot\u00E3o\r\n\ -\ Remover\ efeito\ visual\ quando\ o\ mouse\ sai\ do\ bot\u00E3o\r\n\ -\ Executar\ a\u00E7\u00E3o\ de\ retorno\ ao\ menu\ quando\ o\ bot\u00E3o\ \u00E9\ clicado\r\n
+comment4.params=
+comment4.target=void\ detectarHover()
+comment5.params=mundo
+comment5.target=void\ checarClick(greenfoot.World)
+numComments=6

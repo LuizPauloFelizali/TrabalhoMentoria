@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Moedas
+comment0.text=\r\n\ Classe\ que\ representa\ um\ conjunto\ de\ moedas\ colet\u00E1veis\ no\ jogo.\r\n\ \r\n\ As\ moedas\ s\u00E3o\ itens\ que\ o\ jogador\ pode\ coletar\ para\ aumentar\ seu\r\n\ score\ durante\ a\ partida.\ Quando\ o\ jogador\ interage\ com\ as\ moedas,\ \r\n\ elas\ s\u00E3o\ adicionadas\ ao\ contador\ global\ e\ removidas\ do\ mundo.\r\n\ \r\n\ Herda\ de\ ItemInterativo\ para\ compartilhar\ funcionalidades\ comuns\r\n\ como\ detec\u00E7\u00E3o\ de\ proximidade\ do\ jogador\ e\ sistema\ de\ hitbox.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.0.0\ \r\n\ @since\ 12.11.2025\r\n
+comment1.params=moedas
+comment1.target=Moedas(int)
+comment1.text=\r\n\ Construtor\ da\ classe\ Moedas.\r\n\ \r\n\ Inicializa\ o\ objeto\ com\ uma\ quantidade\ espec\u00EDfica\ de\ moedas\r\n\ e\ configura\ uma\ \u00E1rea\ de\ colis\u00E3o\ m\u00EDnima\ para\ detec\u00E7\u00E3o\ pelo\ \r\n\ jogador\ (hitbox\ de\ 10x10\ pixels).\r\n\ \r\n\ @param\ moedas\ Quantidade\ de\ moedas\ que\ este\ objeto\ cont\u00E9m\r\n
+comment2.params=mensagem
+comment2.target=void\ investigar(Mensagem)
+comment2.text=\r\n\ Implementa\u00E7\u00E3o\ do\ m\u00E9todo\ abstrato\ da\ classe\ ItemInterativo.\r\n\ Processa\ a\ coleta\ das\ moedas\ pelo\ jogador.\r\n\ \r\n\ Adiciona\ as\ moedas\ ao\ contador\ global\ do\ jogo,\ exibe\ mensagem\r\n\ informativa,\ reproduz\ efeito\ sonoro\ e\ remove\ este\ objeto\ do\ mundo.\r\n\ \r\n\ @param\ mensagem\ Sistema\ de\ mensagens\ para\ exibir\ feedback\ visual\ ao\ jogador\r\n
+comment3.params=mensagem
+comment3.target=void\ mensagemColetarMoedas(Mensagem)
+comment3.text=\r\n\ Exibe\ mensagem\ informativa\ sobre\ a\ coleta\ das\ moedas.\r\n\ \r\n\ Mensagem\ especial\ \u00E9\ exibida\ se\ o\ jogador\ coletou\ todas\ as\r\n\ 10\ moedas\ da\ casa,\ incentivando\ a\ fuga.\r\n\ \r\n\ @param\ mensagem\ Sistema\ de\ mensagens\ do\ jogo\r\n
+numComments=4

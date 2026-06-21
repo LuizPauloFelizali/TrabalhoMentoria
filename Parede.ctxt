@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Parede
+comment0.text=\r\n\ Classe\ que\ representa\ uma\ parede\ horizontal\ invis\u00EDvel\ no\ jogo.\r\n\ \r\n\ Cria\ barreiras\ f\u00EDsicas\ que\ impedem\ a\ passagem\ de\ personagens\ e\r\n\ outros\ Actors\ do\ jogo,\ enquanto\ mant\u00E9m-se\ visualmente\ transparente\r\n\ para\ n\u00E3o\ interferir\ na\ est\u00E9tica\ do\ cen\u00E1rio.\ A\ altura\ \u00E9\ fixa\ enquanto\r\n\ a\ largura\ \u00E9\ passada\ por\ parametro\ para\ permitir\ diferentes\ tamanhos\ de\ barreiras.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 1.0.0\ \r\n\ @since\ 12.11.2025\r\n
+comment1.params=largura\ altura
+comment1.target=Parede(int,\ int)
+comment2.params=
+comment2.target=Parede\ vertical()
+comment3.params=
+comment3.target=Parede\ horizontal()
+comment4.params=altura
+comment4.target=Parede\ vertical(int)
+comment5.params=largura
+comment5.target=Parede\ horizontal(int)
+numComments=6

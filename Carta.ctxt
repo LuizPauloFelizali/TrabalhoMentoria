@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Carta
+comment0.text=\r\n\ Classe\ que\ representa\ uma\ carta\ colet\u00E1vel\ no\ jogo.\r\n\ \r\n\ As\ cartas\ s\u00E3o\ itens\ de\ hist\u00F3ria\ que\ cont\u00EAm\ pistas\ e\ narrativas.\r\n\ Quando\ o\ jogador\ interage\ com\ uma\ carta,\ um\ mundo\ espec\u00EDfico\r\n\ \u00E9\ aberto\ para\ exibir\ seu\ conte\u00FAdo.\r\n\ \r\n\ Herda\ de\ ItemInterativo\ para\ funcionalidades\ comuns\ de\ intera\u00E7\u00E3o.\r\n\ \r\n\ @author\ FOX\u00B3\ \r\n\ -\ Juliano\ Vieira\ Goulart\r\n\ -\ Luiz\ Paulo\ Selvati\ Fonseca\ Felizali\r\n\ -\ Karol\ Guimar\u00E3es\ Souza\ de\ Miranda\r\n\ @version\ 2.0.0\ \r\n\ @since\ 02.12.2025\r\n
+comment1.params=numeroCarta\ mundoMapa
+comment1.target=Carta(int,\ greenfoot.World)
+comment1.text=\r\n\ Construtor\ da\ classe\ Carta.\r\n\ \r\n\ Inicializa\ a\ carta\ com\ um\ n\u00FAmero\ identificador\ e\ uma\ refer\u00EAncia\r\n\ ao\ mundo\ de\ origem.\ Configura\ uma\ hitbox\ m\u00EDnima\ para\ detec\u00E7\u00E3o.\r\n\ \r\n\ @param\ numeroCarta\ N\u00FAmero\ identificador\ da\ carta\r\n\ @param\ mundoMapa\ Mundo\ de\ origem\ para\ retorno\ ap\u00F3s\ leitura\r\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ Sobrescreve\ o\ m\u00E9todo\ act()\ para\ detectar\ intera\u00E7\u00E3o\ autom\u00E1tica.\r\n\ \r\n\ Quando\ o\ jogador\ est\u00E1\ pr\u00F3ximo\ e\ pressiona\ 'E',\ a\ carta\ \u00E9\ aberta\r\n\ automaticamente\ chamando\ o\ m\u00E9todo\ investigar().\r\n
+comment3.params=mensagem
+comment3.target=void\ investigar(Mensagem)
+comment3.text=\r\n\ Implementa\u00E7\u00E3o\ do\ m\u00E9todo\ abstrato\ da\ classe\ ItemInterativo.\r\n\ Abre\ a\ carta\ para\ leitura.\r\n\ \r\n\ Altera\ o\ mundo\ atual\ para\ o\ MundoCarta\ correspondente\ ao\ n\u00FAmero\r\n\ da\ carta,\ permitindo\ ao\ jogador\ ler\ seu\ conte\u00FAdo.\r\n\ \r\n\ @param\ mensagem\ Sistema\ de\ mensagens\ (n\u00E3o\ utilizado\ nesta\ implementa\u00E7\u00E3o)\r\n
+comment4.params=
+comment4.target=void\ abrirCarta()
+comment4.text=\r\n\ Abre\ a\ carta\ para\ leitura.\r\n\ \r\n\ Transiciona\ para\ o\ MundoCarta\ espec\u00EDfico,\ passando\ o\ n\u00FAmero\r\n\ da\ carta\ e\ o\ mundo\ de\ origem\ para\ poss\u00EDvel\ retorno.\r\n
+numComments=5
